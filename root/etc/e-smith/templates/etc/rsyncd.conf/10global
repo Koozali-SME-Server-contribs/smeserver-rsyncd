@@ -1,0 +1,17 @@
+# Global Configuration for rsync daedmon  on KOOZALI SME SERVER
+
+port = {$rsyncd{'TCPPort'} || '873'}
+max connections = {$rsyncd{'MaxConnections'} || '20'}
+transfer logging = yes
+strict modes = {$rsyncd{'StrictMode'} || 'yes'}
+reverse lookup  = {$rsyncd{'Reverse'} || 'no'}
+timeout = {$rsyncd{'Timeout'} || '900'}
+ignore nonreadable = {$rsyncd{'IgnoreNonreadable'} || 'yes'}
+use chroot = {$rsyncd{'Chroot'} || 'yes'}
+read only = {$rsyncd{'ReadOnly'} || 'yes'}
+dont compress = *.gz *.tgz *.zip *.z *.Z *.rpm *.deb *.bz2
+list = {$rsyncd{'List'} || 'yes'}
+motd file = /etc/rsyncd.motd
+log file = /var/log/rsyncd.log
+uid = nobody
+gid = nobody
