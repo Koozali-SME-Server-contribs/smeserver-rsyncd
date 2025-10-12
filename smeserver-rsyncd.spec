@@ -1,6 +1,6 @@
 %define name smeserver-rsyncd
 %define version 1.0
-%define release 2
+%define release 3
 Summary: SMEserver rpm for rsyncd
 Name: %{name}
 Version: %{version}
@@ -16,6 +16,7 @@ BuildRoot: /var/tmp/%{name}-%{version}
 BuildArchitectures: noarch
 BuildRequires: e-smith-devtools
 Requires: e-smith-release >= 10
+Requires: rsync-daemon
 AutoReqProv: no
 
 
@@ -23,6 +24,9 @@ AutoReqProv: no
 SMEserver rpm for setting up rsyncd 
 
 %changelog
+* Sun Oct 10 2025 Trevor Batley <trevorb@koozali.org> 1.0-3.sme
+- el8 needs requires rsync-daemon [SME: 13222]
+
 * Thu Oct 09 2025 cvs2git.sh aka Brian Read <brianr@koozali.org> 1.0-2.sme
 - Roll up patches and move to git repo [SME: 12338]
 
