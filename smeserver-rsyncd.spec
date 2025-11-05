@@ -1,10 +1,10 @@
 %define name smeserver-rsyncd
 %define version 1.0
-%define release 3
+%define release 4
 Summary: SMEserver rpm for rsyncd
 Name: %{name}
 Version: %{version}
-Release: %{release}
+Release: %{release}%{?dist}
 License: GNU GPL version 2
 URL: http://www.contribs.org
 Distribution: SME Server
@@ -24,6 +24,9 @@ AutoReqProv: no
 SMEserver rpm for setting up rsyncd 
 
 %changelog
+* Wed Nov 05 2025 Trevor Batley <trevorb@koozali.org> 1.0-4.sme
+- add %{?dist} onto RElease so that rpm insludes .el8.sme in name [SME: 13269]
+
 * Sun Oct 10 2025 Trevor Batley <trevorb@koozali.org> 1.0-3.sme
 - el8 needs requires rsync-daemon [SME: 13222]
 
