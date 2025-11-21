@@ -10,4 +10,4 @@ event_link("systemd-reload", $event, "89");
 event_link("systemd-default", $event, "88");
 
 templates2events("/etc/rsyncd.conf", ($event, qw(pre-backup bootstrap-console-save remoteaccess-update) ) );
-templates2events("/etc/xinet.d/rsync", ($event, qw(pre-backup bootstrap-console-save remoteaccess-update) ) );
+templates2events("/etc/xinetd.d/rsync", ($event, qw(pre-backup bootstrap-console-save remoteaccess-update) ) );

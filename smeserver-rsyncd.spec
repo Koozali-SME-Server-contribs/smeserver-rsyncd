@@ -1,6 +1,6 @@
 %define name smeserver-rsyncd
 %define version 1.0
-%define release 4
+%define release 5
 Summary: SMEserver rpm for rsyncd
 Name: %{name}
 Version: %{version}
@@ -24,6 +24,9 @@ AutoReqProv: no
 SMEserver rpm for setting up rsyncd 
 
 %changelog
+* Fri Nov 21 2025 Vasarhelyi Zsolt <zsoltv@koozali.org> 1.0-5.sme
+- fix templates2events typo in createlinks
+
 * Wed Nov 05 2025 Trevor Batley <trevorb@koozali.org> 1.0-4.sme
 - add %{?dist} onto RElease so that rpm insludes .el8.sme in name [SME: 13269]
 
