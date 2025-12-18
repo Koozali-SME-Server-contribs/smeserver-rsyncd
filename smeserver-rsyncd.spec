@@ -30,7 +30,7 @@ SMEserver rpm for setting up rsyncd
 * Wed Nov 05 2025 Trevor Batley <trevorb@koozali.org> 1.0-4.sme
 - add %{?dist} onto RElease so that rpm insludes .el8.sme in name [SME: 13269]
 
-* Sun Oct 10 2025 Trevor Batley <trevorb@koozali.org> 1.0-3.sme
+* Fri Oct 10 2025 Trevor Batley <trevorb@koozali.org> 1.0-3.sme
 - el8 needs requires rsync-daemon [SME: 13222]
 
 * Thu Oct 09 2025 cvs2git.sh aka Brian Read <brianr@koozali.org> 1.0-2.sme
